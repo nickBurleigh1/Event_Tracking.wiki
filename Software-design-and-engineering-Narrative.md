@@ -1,4 +1,4 @@
-# Software design and engineering Narrative
+
 
 The artifact is the Event Tracking app, created in the mobile apps course here at SNHU.  
 
